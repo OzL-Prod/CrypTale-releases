@@ -68,7 +68,35 @@ Every dungeon is different. **Same seed + same settings = same dungeon**, block 
 - Chances follow the **tier count**: set the first and the last tier, the others fall in between
 - **Bigger dungeons, better odds**. A floor chance (0.1 %) keeps even a 1×1 dungeon worth a try
 - 🔥 The hardest tier, max size, Hardcore: **an epic every time**
-- Pools filled **in game**, by drag and drop
+- 🎒 **Ready-made pools** for the first 5 tiers, vanilla items from copper and rusty gear up to adamantite and mithril
+- Pools changed **in game**, by drag and drop
+
+### 📈 Endless Leveling (optional)
+
+With [Endless Leveling](https://www.curseforge.com/hytale/mods/endless-leveling) installed, **monsters scale with you**.
+
+- The level cap (**250**) is split into **one band per tier**: with 5 tiers, 1-50, 50-100, 100-150, 150-200, 200-250
+- Each time a room locks, your level is read and held within the tier's band
+- Monsters: **+1 per tier** (max +5), never above the band. Boss: **+10**, may go past it
+- ☠️ Hardcore doubles both bonuses: monsters +2 to +10, boss **+20**
+- A level 1 in the last tier meets level 200+ monsters: pick your tier wisely
+- Everything is tunable in `/cryptale config` → **Monsters** → **All tiers**
+
+```
+Monster levels, 5 tiers (cap 250): monsters/boss
+
+NORMAL           Lv 1     Lv 30    Lv 250
+T1  1-50         2/11     31/40    50/60
+T2  50-100       52/60    52/60    100/110
+T5  200-250      205/210  205/210  250/260
+
+HARDCORE         Lv 1     Lv 30    Lv 250
+T1  1-50         3/21     32/50    50/70
+T2  50-100       54/70    54/70    100/120
+T5  200-250      210/220  210/220  250/270
+```
+
+Without Endless Leveling, monsters keep the level the server gives them.
 
 ### 🛠️ Admin
 
@@ -84,11 +112,26 @@ Every dungeon is different. **Same seed + same settings = same dungeon**, block 
 ## 📥 Install
 
 1. ⬇️ Download the latest **`CrypTale-x.y.z.jar`** from [Releases](../../releases/latest)
-2. 📂 Drop it into your server's plugin folder and restart
-3. 💰 Open `/cryptale config` → **Loot** and fill the pools (empty by default)
-4. 🎮 `/give CrypTale_Dungeon_Machine`, place it, press **F**
+2. 📂 Drop it into your plugin folder and restart
+3. 🔨 Craft the **Dungeon Machine** at a Workbench (10 stone + 4 logs), or `/give CrypTale_Dungeon_Machine`
+4. 🎮 Place it, press **F**, pick your dungeon
+5. 💰 Optional: tune the loot pools in `/cryptale config` → **Loot** (filled by default)
 
-> **Requires** Hytale server **0.7.5+** (built against 0.7.6).
+> **Optional**:
+1. [Endless Leveling](https://www.curseforge.com/hytale/mods/endless-leveling) for monster levels.
+2. [MajorDungeon].(https://www.curseforge.com/hytale/mods/major-dungeons) for some more monsters.
+---
+
+## 📝 Changelog
+
+### 1.0.1
+- 📈 Endless Leveling support (optional): monster levels per tier band, boss above, Hardcore ×2
+- 🎒 Default loot pools for the first 5 tiers
+- 🔨 The Dungeon Machine can be crafted (Workbench, tier 1)
+- 🖼️ Mod icon
+
+### 1.0.0
+- First release
 
 ---
 
