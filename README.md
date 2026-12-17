@@ -5,7 +5,7 @@
 **Procedural dungeons for Hytale servers**
 
 ![Version](https://img.shields.io/github/v/release/OzL-Prod/CrypTale-releases?color=gold)
-![Hytale](https://img.shields.io/badge/Hytale%20server-0.7.5%2B-blue)
+![Hytale](https://img.shields.io/badge/Hytale%20server-0.8.0%2B-blue)
 ![Java](https://img.shields.io/badge/Java-25-orange)
 ![License](https://img.shields.io/badge/license-MIT--0-green)
 
@@ -123,6 +123,11 @@ Without Endless Leveling, monsters keep the level the server gives them.
 ---
 
 ## 📝 Changelog
+
+### 1.1.0
+- 🆕 Hytale 0.8 support: Dungeon Machine, room doors and vault door on the new block interactions
+- 🔔 Server owners can be told when an update is out on CurseForge
+- ⚠️ Hytale 0.7 is no longer supported: stay on 1.0.1 if your server still runs 0.7
 
 ### 1.0.1
 - 📈 Endless Leveling support (optional): monster levels per tier band, boss above, Hardcore ×2
